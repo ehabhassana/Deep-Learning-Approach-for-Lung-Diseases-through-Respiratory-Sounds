@@ -1,12 +1,16 @@
-# Imbalance-Aware CNN-XGBoost with Multi-Feature Fusion for Respiratory Sound Classification
+# Deep-Learning-Approach-for-Lung-Diseases-through-Respiratory-Sounds
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+
 ## 📚 Description
+This repository contains the official code and implementation supporting:
+- **M.Sc. Thesis (AASTMT, Dec 2026):** *"A Deep Learning Approach to Lung Disease Classification Using Respiratory Sounds"*
+- **Accepted Conference Paper — ICCTA 2026 (#146):** *"Deep Learning Approach for Lung Diseases through Respiratory Sounds: Evaluation of Imbalance Mitigation and Patient-Level Validation via CNN-XGBoost"*
 
-This repository contains the official implementation for the paper and master's thesis:\
-**"Imbalance-Aware CNN-XGBoost with Multi-Feature Fusion for Respiratory Sound Classification"**.
+*(Note: The repository title reflects the technical framework name used across this project.)*
 
+It provides a respiratory sound classification framework (e.g., COPD, Pneumonia, Bronchiolitis) combining CNN-based feature extraction with XGBoost classification, patient-level stratified 3-fold cross-validation, and imbalance-handling strategies (SMOTE and class weighting).
 We provide a reproducible framework for classifying respiratory sounds (e.g., COPD, Pneumonia, Bronchiolitis, Bronchiectasis) using a sequential hybrid architecture that combines a Convolutional Neural Network (CNN) feature extractor with XGBoost for regularized, non-linear classification.
 
 ## ✨ Key Features
