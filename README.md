@@ -42,8 +42,8 @@ We provide a reproducible framework for classifying respiratory sounds (e.g., CO
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ehabhassana/Imbalance-Aware-CNN-XGBoost-with-Multi-Feature-Fusion-for-Respiratory-Sound-Classification.git
-cd Imbalance-Aware-CNN-XGBoost-with-Multi-Feature-Fusion-for-Respiratory-Sound-Classification
+git clone https://github.com/ehabhassana/Deep-Learning-Approach-for-Lung-Diseases-through-Respiratory-Sounds.git
+cd Deep-Learning-Approach-for-Lung-Diseases-through-Respiratory-Sounds
 ```
 
 ## Dataset
